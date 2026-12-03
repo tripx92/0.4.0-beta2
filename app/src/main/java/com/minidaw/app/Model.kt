@@ -119,6 +119,7 @@ class UiState(val ctx: Context) {
     val snap = FloatArray(Native.SNAP_SIZE)
     val meters = FloatArray(Native.MAX_TRACKS * 2 + 8)
     var tick by mutableIntStateOf(0)
+    @set:JvmName("setBpmState")
     var bpm by mutableFloatStateOf(175f); var playing by mutableStateOf(false); var metro by mutableStateOf(false)
     var posText by mutableStateOf("1.1.1"); var cpu by mutableFloatStateOf(0f); var progress by mutableFloatStateOf(0f)
     var audioOk by mutableStateOf(true)
